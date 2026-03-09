@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Hide default password reveal eye icon and clear button in Edge/IE to prevent duplicate icons */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}
